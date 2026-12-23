@@ -25,6 +25,9 @@
 | prefix | `s` | split stacked |
 | prefix | `v` | split vertically |
 | prefix | `c` | new window |
+| prefix | `Space` | next window, stay in prefix |
+| prefix | `BSpace` | previous window, stay in prefix |
+| prefix | `Esc` | exit prefix |
 | prefix | `r` | reload config |
 | prefix | `q` | copy mode |
 | copy-mode | `v` | start selection |
